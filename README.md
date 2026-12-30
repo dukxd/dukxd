@@ -1,6 +1,6 @@
 [![Harnoor Singh Bindra · Unreal Engine 5 Developer](cover.jpg)](https://harnoor-singh-bindra.onvoroa.com/)
 
-I’m a computer science student in Ambala, India. I build first-person puzzles in Unreal Engine 5. I’m especially interested in how lighting and layout can give players a clue before they see a prompt.
+I’m a computer science student in India. I build first-person puzzles in Unreal Engine 5. I’m especially interested in how lighting and layout can give players a clue before they see a prompt.
 
 **I’m looking for an internship in gameplay programming or level design.**
 
