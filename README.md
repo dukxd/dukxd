@@ -13,6 +13,8 @@ I’m a computer science student in Ambala, India. I build first-person puzzles 
 | [![The locked door in room A-01](reactor.webp)](https://harnoor-singh-bindra.onvoroa.com/reactor-meltdown.html) | [![Island ruins at sunset](paradise.webp)](https://harnoor-singh-bindra.onvoroa.com/unreal-paradise.html) |
 | **Gameplay programming** · I used a line trace and a Blueprint Interface to let a keycard door and a generator share one interaction prompt. Players race a countdown to restore power and escape. | **Level design and lighting** · I framed two stone arches against reflected sunlight so players could spot the ruins across the valley. Inside the courtyard, broken walls reveal the route a little at a time. |
 
+**[Reactor Meltdown · View gameplay and Blueprint diagrams](./Reactor-Meltdown/)**
+
 ## Skills and training
 
 - **Unreal Engine 5** · Blueprint scripting, UMG, Timelines, collision and line traces
